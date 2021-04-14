@@ -1,6 +1,6 @@
 {
   "name": "@chatui/core",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "description": "The React library for Chatbot UI",
   "main": "lib/index.js",
   "module": "es/index.js",
@@ -13,9 +13,9 @@
     "lib"
   ],
   "scripts": {
-    "build": "gulp && npm run build:types",
-    "build:types": "tsc -p tsconfig.build.json",
-    "build:umd": "BABEL_ENV=umd rollup -c && gulp umd",
+    "build": "node init && gulp && npm run build:types",
+    "build:types": "node init && tsc -p tsconfig.build.json",
+    "build:umd": "node init && BABEL_ENV=umd rollup -c && gulp umd",
     "prepublishOnly": "npm run build & npm run build:umd",
     "test": "jest",
     "test:watch": "jest --watch",
