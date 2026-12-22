@@ -26,7 +26,7 @@
     "@babel/runtime-corejs3": "^7.12.5",
     "clsx": "^1.1.1",
     "core-js": "^3.8.1",
-    "dompurify": "^1.0.11",
+    "dompurify": "^3.5.0",
     "intersection-observer": "^0.12.0"
   },
   "devDependencies": {
