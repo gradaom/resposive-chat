@@ -13,9 +13,9 @@
     "lib"
   ],
   "scripts": {
-    "build": "node init && gulp && npm run build:types",
-    "build:types": "node init && tsc -p tsconfig.build.json",
-    "build:umd": "node init && BABEL_ENV=umd rollup -c && gulp umd",
+    "build": "gulp && npm run build:types",
+    "build:types": "tsc -p tsconfig.build.json",
+    "build:umd": "BABEL_ENV=umd rollup -c && gulp umd",
     "prepublishOnly": "npm run build & npm run build:umd",
     "test": "jest",
     "test:watch": "jest --watch",
